@@ -1,7 +1,7 @@
 {
   "stato": "OK",
   "messaggio": "Entrambe le fonti (Senato e Camera) funzionano.",
-  "aggiornato_il": "2026-11-29 14:02",
+  "aggiornato_il": "2026-11-30 16:43",
   "fonti": [
     {
       "fonte": "Senato",
@@ -143,6 +143,27 @@
       "link": "http://dati.senato.it/ddl/60441"
     },
     {
+      "ramo": "Senato",
+      "titolo": "Introduzione dell'articolo 656-bis del codice di procedura penale e altre disposizioni concernenti una modalità speciale di esecuzione non carceraria della pena detentiva per i condannati ultrasettantacinquenni",
+      "stato": "assegnato (no esame)",
+      "data": "2026-11-27",
+      "link": "http://dati.senato.it/ddl/60525"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Introduzione dell'articolo 47-septies della legge 26 luglio 1975, n. 354, in materia di detenzione domiciliare allargata nei casi di eccezionale distanza temporale tra la commissione del reato e l'esecuzione della pena",
+      "stato": "assegnato (no esame)",
+      "data": "2026-11-27",
+      "link": "http://dati.senato.it/ddl/60526"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
+      "stato": "esame in comm.",
+      "data": "2026-11-27",
+      "link": "http://dati.senato.it/ddl/60634"
+    },
+    {
       "ramo": "Camera",
       "titolo": "GIACHETTI: \"Introduzione dell&rsquo;articolo 47-&lt;i&gt;septies&lt;/i&gt; della legge 26 luglio 1975, n. 354, in materia di detenzione domiciliare allargata nei casi di eccezionale distanza temporale tra la commissione del reato e l&rsquo;esecuzione della pena\" (3144)",
       "stato": "Assegnato",
@@ -256,10 +277,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "stato": "assegnato (no esame)",
+      "titolo": "Divieto generale dell'attività venatoria e disposizioni per la tutela delle specie Canis lupus e Ursus arctos",
+      "stato": "da assegn. a commis.",
       "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60634"
+      "link": "http://dati.senato.it/ddl/60636"
     },
     {
       "ramo": "Senato",
@@ -285,7 +306,7 @@
     {
       "ramo": "Senato",
       "titolo": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell'istruzione e del merito, per la promozione dell'integrazione degli studenti stranieri nell'ambito scolastico, nonché in materia di formazione superiore e ricerca",
-      "stato": "appr. def. non pubbl",
+      "stato": "appr. definit. Legge",
       "data": "2026-11-26",
       "link": "http://dati.senato.it/ddl/60612"
     },
@@ -302,6 +323,20 @@
       "stato": "da assegn. a commis.",
       "data": "2026-11-26",
       "link": "http://dati.senato.it/ddl/60633"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche",
+      "stato": "da assegn. a commis.",
+      "data": "2026-11-26",
+      "link": "http://dati.senato.it/ddl/60637"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per la salvaguardia, il recupero e la valorizzazione delle cummerse di Locorotondo e delle analoghe tipologie architettoniche tradizionali della Valle d'Itria",
+      "stato": "da assegn. a commis.",
+      "data": "2026-11-26",
+      "link": "http://dati.senato.it/ddl/60635"
     },
     {
       "ramo": "Camera",
@@ -477,41 +512,6 @@
       "stato": "esame in comm.",
       "data": "2026-11-25",
       "link": "http://dati.senato.it/ddl/55259"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 114 della Costituzione, in materia di ordinamento e poteri della Città di Roma, capitale della Repubblica",
-      "stato": "concluso l'esame",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/55355"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/57491"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Dichiarazione di monumento nazionale di teatri italiani",
-      "stato": "esame in comm.",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/58138"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Norme in materia di usi nonché di redazione e aggiornamento delle raccolte degli usi generali, regionali, interterritoriali e locali",
-      "stato": "esame in comm.",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/60330"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/59843"
     },
     {
       "ramo": "Camera",
