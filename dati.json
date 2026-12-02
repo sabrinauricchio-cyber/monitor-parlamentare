@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-01 23:39",
+  "aggiornato_il": "2026-12-02 05:24",
   "fonti": [
     {
       "fonte": "Senato",
@@ -16,6 +16,146 @@
   ],
   "numero_atti": 45,
   "atti": [
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 165 del codice penale e all'articolo 115-bis del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/55347"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Misure per la trasparenza dei programmi elettorali dei partiti",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/56628"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di partecipazione popolare alla titolarità di azioni e quote delle società sportive",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/58192"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/58124"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Dichiarazione di monumento nazionale di teatri italiani",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/58138"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Norme in materia di usi nonché di redazione e aggiornamento delle raccolte degli usi generali, regionali, interterritoriali e locali",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60330"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione di uno scudo democratico a difesa delle libertà costituzionali e dell'integrità del processo democratico dalle ingerenze straniere",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/59112"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 2044 del codice civile e all'articolo 185 del codice penale in materia di responsabilità civile nei casi di eccesso di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/59262"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per la determinazione dei livelli essenziali delle prestazioni",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/59476"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
+      "stato": "approvato",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/59741"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di rilascio di immobili",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60131"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche al codice civile in materia di risarcimento del danno",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60259"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 52 del codice penale in materia di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60322"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60427"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60550"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per la protezione del processo elettorale a livello locale, regionale e nazionale nonché per l'elezione dei membri del Parlamento europeo spettanti all'Italia",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60546"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60634"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60639"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per l'istituzione del Sistema nazionale per la resilienza democratica e per il contrasto alle manipolazioni informative e alle ingerenze straniere",
+      "stato": "esame in comm.",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60579"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "stato": "restit. al Governo",
+      "data": "2026-12-01",
+      "link": "http://dati.senato.it/ddl/60638"
+    },
     {
       "ramo": "Senato",
       "titolo": "Modifiche alla legge 11 febbraio 1992, n. 157, in materia di periodi di attività venatoria, di divieto dell'esercizio venatorio con l'accompagnamento di minori e di disciplina del rilascio della licenza di porto di fucile per uso di caccia",
@@ -158,13 +298,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "stato": "esame in comm.",
-      "data": "2026-11-27",
-      "link": "http://dati.senato.it/ddl/60634"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Istituzione del Premio \"Dottor Geppino Micheletti\"",
       "stato": "assegnato (no esame)",
       "data": "2026-11-26",
@@ -186,13 +319,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Delega al Governo per la determinazione dei livelli essenziali delle prestazioni",
-      "stato": "esame in comm.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/59476"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Modifiche alla legge 15 aprile 2024, n. 55, in materia di disciplina delle professioni pedagogiche ed educative",
       "stato": "in relazione",
       "data": "2026-11-26",
@@ -204,132 +330,6 @@
       "stato": "in relazione",
       "data": "2026-11-26",
       "link": "http://dati.senato.it/ddl/60143"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione nella città di Verona del Museo nazionale Danteum",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/59803"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "stato": "approvato",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60533"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
-      "stato": "esame in comm.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60549"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
-      "stato": "esame in comm.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60427"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per l'attribuzione ai comuni delle aree interne del gettito dell'imposta municipale propria relativo agli immobili classificati nel gruppo catastale D e per il rafforzamento dell'autonomia finanziaria locale",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60449"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Riforma della fiscalità delle grandi attività finanziarie e istituzione del Fondo taglia tasse su lavoro e imprese",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60560"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Delega al Governo in materia di valutazione, revisione e razionalizzazione dei sussidi e degli incentivi alle imprese, e destinazione delle risorse conseguite alla riduzione del costo del lavoro",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60561"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la prevenzione del burnout e per la tutela del benessere psicofisico nella professione forense",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60576"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Divieto generale dell'attività venatoria e disposizioni per la tutela delle specie Canis lupus e Ursus arctos",
-      "stato": "da assegn. a commis.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60636"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni in materia di trasparenza delle informazioni sull'accessibilità delle strutture ricettive e degli alloggi destinati a locazione turistica presenti sulle piattaforme digitali di prenotazione",
-      "stato": "da assegn. a commis.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60632"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60631"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni in materia di attività libero-professionale del personale delle professioni sanitarie",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60608"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell'anno scolastico 2026/2027, per l'accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell'istruzione e del merito, per la promozione dell'integrazione degli studenti stranieri nell'ambito scolastico, nonché in materia di formazione superiore e ricerca",
-      "stato": "appr. definit. Legge",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60612"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 7 ottobre 1969, n. 742, in materia di sospensione feriale dei termini processuali",
-      "stato": "assegnato (no esame)",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60629"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche al testo unico delle disposizioni legislative in materia di imposta sul valore aggiunto, di cui al decreto legislativo 19 gennaio 2026, n. 10, in materia di costituzione di un gruppo IVA da parte degli enti del Servizio sanitario nazionale e delle società in house da essi interamente partecipate",
-      "stato": "da assegn. a commis.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60633"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche",
-      "stato": "da assegn. a commis.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60637"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la salvaguardia, il recupero e la valorizzazione delle cummerse di Locorotondo e delle analoghe tipologie architettoniche tradizionali della Valle d'Itria",
-      "stato": "da assegn. a commis.",
-      "data": "2026-11-26",
-      "link": "http://dati.senato.it/ddl/60635"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Norme per la promozione dell'equilibrio tra i sessi nelle autorità indipendenti, negli organi delle società a controllo pubblico e delle società quotate e nei comitati di consulenza del Governo",
-      "stato": "esame in comm.",
-      "data": "2026-11-25",
-      "link": "http://dati.senato.it/ddl/55259"
     }
   ]
 }
