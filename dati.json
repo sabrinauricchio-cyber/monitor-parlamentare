@@ -1,7 +1,7 @@
 {
   "stato": "OK",
   "messaggio": "Entrambe le fonti (Senato e Camera) funzionano.",
-  "aggiornato_il": "2026-12-04 22:38",
+  "aggiornato_il": "2026-12-05 14:08",
   "fonti": [
     {
       "fonte": "Senato",
@@ -16,6 +16,41 @@
   ],
   "numero_atti": 95,
   "atti": [
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-04",
+      "link": "http://dati.senato.it/ddl/60549"
+    },
+    {
+      "ramo": "Camera",
+      "titolo": "ENRICO COSTA ed altri: \"Modifiche alla legge 13 aprile 1988, n. 117, al codice di procedura penale e alle norme di attuazione, di coordinamento e transitorie del medesimo codice, in materia di responsabilità disciplinare e amministrativa dei magistrati, di diritto del cittadino al risarcimento dei danni ingiusti cagionati nell&rsquo;esercizio della funzione giudiziaria e di equa riparazione per l&rsquo;applicazione di misure cautelari o l&rsquo;esercizio palesemente infondato dell&rsquo;azione penale in caso di proscioglimento\" (3158)",
+      "stato": "Assegnato",
+      "data": "2026-12-04",
+      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3158"
+    },
+    {
+      "ramo": "Camera",
+      "titolo": "CARETTA e CIABURRO: \"Concessione di agevolazioni tributarie e contributive per l&rsquo;erogazione di mensilità aggiuntive della retribuzione per ogni figlio nato o adottato, nonché modifica all&rsquo;articolo 18 della legge 22 maggio 2017, n. 81, in materia di esecuzione del rapporto di lavoro in modalità agile da parte delle lavoratrici e dei lavoratori con figli fino a dodici anni di età o disabili\" (3166)",
+      "stato": "Assegnato",
+      "data": "2026-12-04",
+      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3166"
+    },
+    {
+      "ramo": "Camera",
+      "titolo": "AMBROSI: \"Disposizioni concernenti la riserva di quote generazionali in favore di giovani nella composizione degli organi di amministrazione e controllo delle società a partecipazione pubblica\" (3019)",
+      "stato": "Assegnato",
+      "data": "2026-12-04",
+      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3019"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
+      "stato": "esame in comm.",
+      "data": "2026-12-03",
+      "link": "http://dati.senato.it/ddl/60582"
+    },
     {
       "ramo": "Senato",
       "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
@@ -162,13 +197,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60551"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
-      "stato": "in relazione",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60549"
     },
     {
       "ramo": "Senato",
@@ -333,6 +361,13 @@
     },
     {
       "ramo": "Camera",
+      "titolo": "CIOCCHETTI: \"Istituzione del responsabile per l&rsquo;inclusione, l&rsquo;accessibilità e la non discriminazione presso le imprese\" (3210)",
+      "stato": "Da assegnare",
+      "data": "2026-12-02",
+      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3210"
+    },
+    {
+      "ramo": "Camera",
       "titolo": "QUARTINI ed altri: \"Istituzione del servizio civile volontario delle persone anziane\" (3173)",
       "stato": "In corso di esame in Commissione",
       "data": "2026-12-02",
@@ -358,13 +393,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-01",
       "link": "http://dati.senato.it/ddl/58192"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva",
-      "stato": "esame in comm.",
-      "data": "2026-12-01",
-      "link": "http://dati.senato.it/ddl/58124"
     },
     {
       "ramo": "Camera",
@@ -652,34 +680,6 @@
       "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
       "data": "2026-11-26",
       "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_54"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA: \"Modifiche agli articoli 12, 13 e 22 della legge 11 febbraio 1992, n. 157, in materia di divieto dell&rsquo;esercizio dell&rsquo;attivit&agrave; venatoria mediante l&rsquo;uso dell&rsquo;arco\" (1541)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1541"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "SERGIO COSTA ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio\" (1652)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1652"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA ed altri: &quot;Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio&quot; (1670)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1670"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "ZANELLA ed altri: &quot;Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio&quot; (1673)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1673"
     }
   ]
 }
