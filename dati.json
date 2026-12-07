@@ -1,7 +1,7 @@
 {
-  "stato": "OK",
-  "messaggio": "Entrambe le fonti (Senato e Camera) funzionano.",
-  "aggiornato_il": "2026-12-06 14:17",
+  "stato": "PARZIALE",
+  "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
+  "aggiornato_il": "2026-12-07 16:48",
   "fonti": [
     {
       "fonte": "Senato",
@@ -10,11 +10,11 @@
     },
     {
       "fonte": "Camera",
-      "esito": "OK",
-      "dettaglio": "50 atti"
+      "esito": "ERRORE",
+      "dettaglio": "Fonte non raggiungibile: 503 Server Error: Service Unavailable for url: https://dati.camera.it/sparql?query=PREFIX+ocd%3A+%3Chttp%3A%2F%2Fdati.camera.it%2Focd%2F%3E+SELECT+%3Fa+WHERE+%7B+%3Fa+a+ocd%3Aatto+.+%7D+LIMIT+1&format=application%2Fsparql-results%2Bjson"
     }
   ],
-  "numero_atti": 95,
+  "numero_atti": 45,
   "atti": [
     {
       "ramo": "Senato",
@@ -24,25 +24,25 @@
       "link": "http://dati.senato.it/ddl/60549"
     },
     {
-      "ramo": "Camera",
-      "titolo": "ENRICO COSTA ed altri: \"Modifiche alla legge 13 aprile 1988, n. 117, al codice di procedura penale e alle norme di attuazione, di coordinamento e transitorie del medesimo codice, in materia di responsabilità disciplinare e amministrativa dei magistrati, di diritto del cittadino al risarcimento dei danni ingiusti cagionati nell&rsquo;esercizio della funzione giudiziaria e di equa riparazione per l&rsquo;applicazione di misure cautelari o l&rsquo;esercizio palesemente infondato dell&rsquo;azione penale in caso di proscioglimento\" (3158)",
-      "stato": "Assegnato",
+      "ramo": "Senato",
+      "titolo": "Disposizioni concernenti la riserva di quote generazionali in favore di giovani nella composizione degli organi di amministrazione e controllo delle società a partecipazione pubblica",
+      "stato": "assegnato (no esame)",
       "data": "2026-12-04",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3158"
+      "link": "http://dati.senato.it/ddl/60298"
     },
     {
-      "ramo": "Camera",
-      "titolo": "CARETTA e CIABURRO: \"Concessione di agevolazioni tributarie e contributive per l&rsquo;erogazione di mensilità aggiuntive della retribuzione per ogni figlio nato o adottato, nonché modifica all&rsquo;articolo 18 della legge 22 maggio 2017, n. 81, in materia di esecuzione del rapporto di lavoro in modalità agile da parte delle lavoratrici e dei lavoratori con figli fino a dodici anni di età o disabili\" (3166)",
-      "stato": "Assegnato",
+      "ramo": "Senato",
+      "titolo": "Concessione di agevolazioni tributarie e contributive per l'erogazione di mensilità aggiuntive della retribuzione per ogni figlio nato o adottato, nonché modifica all'articolo 18 della legge 22 maggio 2017, n. 81, in materia di esecuzione del rapporto di lavoro in modalità agile da parte delle lavoratrici e dei lavoratori con figli fino a dodici anni di età o disabili",
+      "stato": "assegnato (no esame)",
       "data": "2026-12-04",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3166"
+      "link": "http://dati.senato.it/ddl/60563"
     },
     {
-      "ramo": "Camera",
-      "titolo": "AMBROSI: \"Disposizioni concernenti la riserva di quote generazionali in favore di giovani nella composizione degli organi di amministrazione e controllo delle società a partecipazione pubblica\" (3019)",
-      "stato": "Assegnato",
+      "ramo": "Senato",
+      "titolo": "Modifiche alla legge 13 aprile 1988, n. 117, al codice di procedura penale e alle norme di attuazione, di coordinamento e transitorie del medesimo codice, in materia di responsabilità disciplinare e amministrativa dei magistrati, di diritto del cittadino al risarcimento dei danni ingiusti cagionati nell'esercizio della funzione giudiziaria e di equa riparazione per l'applicazione di misure cautelari o l'esercizio palesemente infondato dell'azione penale in caso di proscioglimento",
+      "stato": "assegnato (no esame)",
       "data": "2026-12-04",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3019"
+      "link": "http://dati.senato.it/ddl/60545"
     },
     {
       "ramo": "Senato",
@@ -330,356 +330,6 @@
       "stato": "da assegn. a commis.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60649"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "GIRELLI: \"Istituzione della Giornata nazionale per l&rsquo;informazione sulla demenza frontotemporale nonché disposizioni per promuovere la diagnosi della malattia, l&rsquo;assistenza delle persone che ne sono affette e il sostegno dei familiari che se ne prendono cura\" (3107)",
-      "stato": "Assegnato",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3107"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2086. - \"Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell&rsquo;Autorità nazionale anticorruzione (ANAC)\" &lt;i&gt;(approvato dal Senato)&lt;/i&gt;&nbsp;(3197)",
-      "stato": "In corso di esame in Commissione",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3197"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile\" (3159)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3159"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2065. - \"Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell&rsquo;ex ILVA e dell&rsquo;indotto e per il rilancio industriale del territorio\"&lt;i&gt;(approvato dal Senato)&lt;/i&gt;&nbsp; (3199)",
-      "stato": "Approvato con modificazioni. Trasmesso al Senato",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3199"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CIOCCHETTI: \"Istituzione del responsabile per l&rsquo;inclusione, l&rsquo;accessibilità e la non discriminazione presso le imprese\" (3210)",
-      "stato": "Da assegnare",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3210"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "QUARTINI ed altri: \"Istituzione del servizio civile volontario delle persone anziane\" (3173)",
-      "stato": "In corso di esame in Commissione",
-      "data": "2026-12-02",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3173"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Misure per la trasparenza dei programmi elettorali dei partiti",
-      "stato": "esame in comm.",
-      "data": "2026-12-01",
-      "link": "http://dati.senato.it/ddl/56628"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche al codice di procedura penale in materia di sequestro di dispositivi, sistemi informatici o telematici o memorie digitali",
-      "stato": "esame in comm.",
-      "data": "2026-12-01",
-      "link": "http://dati.senato.it/ddl/58159"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni in materia di partecipazione popolare alla titolarità di azioni e quote delle società sportive",
-      "stato": "esame in comm.",
-      "data": "2026-12-01",
-      "link": "http://dati.senato.it/ddl/58192"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CARFAGNA ed altri: \"Istituzione del Registro nazionale degli orfani per crimini domestici\" (2715)",
-      "stato": "Approvato. Trasmesso al Senato",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2715"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "RUFFINO ed altri: \"Modifiche al decreto legislativo 28 febbraio 2021, n. 36, in materia di attività sportiva delle persone con disabilità e di pari opportunità di accesso degli atleti con disabilità intellettive e del neurosviluppo ai gruppi sportivi militari e dei corpi civili dello Stato\" (3153)",
-      "stato": "Assegnato",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3153"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche\" (3203)",
-      "stato": "Restituito al Governo per essere ripresentato all'altro ramo",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3203"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "DEIDDA ed altri: \"Disposizioni per il riconoscimento professionale, l&rsquo;autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza»&nbsp;\" (3209)",
-      "stato": "Da assegnare",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3209"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2065. - \"Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell&rsquo;ex ILVA e dell&rsquo;indotto e per il rilancio industriale del territorio\"&lt;i&gt;(approvato dal Senato)&lt;/i&gt;&nbsp; (3199)",
-      "stato": "In discussione",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3199"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2065. - \"Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell&rsquo;ex ILVA e dell&rsquo;indotto e per il rilancio industriale del territorio\"&lt;i&gt;(approvato dal Senato)&lt;/i&gt;&nbsp; (3199)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3199"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "L'ABBATE: \"Disposizioni in materia di assistenza veterinaria gratuita per gli animali da compagnia appartenenti a persone in condizioni di vulnerabilità economica e sociale e per gli animali di affezione privi di proprietario\" (3149)",
-      "stato": "Assegnato",
-      "data": "2026-12-01",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3149"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "AMATO ed altri: \"Disciplina del diritto alla pensione di reversibilità in favore del convivente di fatto superstite\" (3204)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3204"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CECCHETTI: \"Abrogazione del comma 7 dell&rsquo;articolo 5 del decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, e disposizioni concernenti il valore nominale dei buoni pasto attribuiti al personale delle amministrazioni pubbliche\" (3205)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3205"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche\" (3203)",
-      "stato": "Assegnato",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3203"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche\" (3203)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3203"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti\" (3206)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3206"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa\" (3207)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3207"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l&rsquo;interoperabilità dei relativi dati\" (3208)",
-      "stato": "Da assegnare",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3208"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l&rsquo;economia circolare e le bonifiche\" (3133)",
-      "stato": "Approvato definitivamente dal Senato. Legge",
-      "data": "2026-11-30",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3133"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRUZZONE ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, in materia di revisione dei piani faunistico-venatori regionali, di valutazione di incidenza ambientale e di controllo della fauna selvatica\" (136)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_136"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BOF ed altri: &quot;Disposizioni per l&rsquo;integrazione delle norme adottate in attuazione della direttiva 92/43/CEE del Consiglio, del 21 maggio 1992, relativa alla conservazione degli &lt;em&gt;habitat&lt;/em&gt; naturali e seminaturali e della flora e della fauna selvatiche, mediante introduzione di un regime di deroga per la specie &lt;em&gt;canis lupus&lt;/em&gt;&quot; (1081)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1081"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CONSIGLIO REGIONALE DEL FRIULI VENEZIA GIULIA: \"Norme in materia di prevenzione dei danni causati dalla fauna selvatica. Modifica alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio\" (1002)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1002"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA: \"Modifiche alla legge 11 febbraio 1992, n. 157, in materia di periodi di attivit&agrave; venatoria, di divieto dell&rsquo;esercizio venatorio con l&rsquo;accompagnamento di minori e di disciplina del rilascio della licenza di porto di fucile per uso di caccia\" (54)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_54"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA: \"Modifiche agli articoli 12, 13 e 22 della legge 11 febbraio 1992, n. 157, in materia di divieto dell&rsquo;esercizio dell&rsquo;attivit&agrave; venatoria mediante l&rsquo;uso dell&rsquo;arco\" (1541)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1541"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "SERGIO COSTA ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio\" (1652)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1652"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA ed altri: &quot;Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio&quot; (1670)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1670"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "ZANELLA ed altri: &quot;Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio&quot; (1673)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1673"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRUZZONE ed altri: \"Modifica all&rsquo;articolo 2 della legge 11 febbraio 1992, n. 157, in materia di esclusione del lupo (&lt;em&gt;canis lupus&lt;/em&gt;) dall&rsquo;elenco delle specie particolarmente protette\" (2162)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2162"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "ZANELLA: &quot;Modifiche all&rsquo;articolo 842 del codice civile, in materia di abolizione del diritto di accesso al fondo altrui per l&rsquo;esercizio della caccia&quot; (2422)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2422"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CARAMIELLO ed altri: \"Modifiche all&rsquo;articolo 842 del codice civile e alla legge 11 febbraio 1992, n. 157, in materia di abolizione del diritto di accesso al fondo altrui per l&rsquo;esercizio della caccia\" (2413)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2413"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA: \"Modifiche all&rsquo;articolo 842 del codice civile e alla legge 11 febbraio 1992, n. 157, in materia di abolizione del diritto di accesso al fondo altrui per l&rsquo;esercizio della caccia\" (27)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_27"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CARAMIELLO ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, e all&rsquo;articolo 544-&lt;em&gt;ter &lt;/em&gt;del codice penale, in materia di divieto di utilizzo dei richiami vivi nell&rsquo;attivit&agrave; venatoria\" (2047)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2047"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 1552. - Senatori MALAN ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio\"&lt;i&gt;(approvata dal Senato)&lt;/i&gt;&nbsp;(2984)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2984"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Legge quadro per la salute e la sicurezza nelle piscine\" (2576)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2576"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "ZANELLA ed altri: \"Introduzione dell&rsquo;articolo 19.1 e modifica all&rsquo;articolo 27 della legge 11 febbraio 1992, n. 157, concernenti il diritto all&rsquo;obiezione di coscienza per il personale addetto al controllo della fauna selvatica e la formazione del personale preposto alla vigilanza venatoria\" (2799)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_2799"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 1809. - &quot;Modifica dell&rsquo;intesa tra il Governo della Repubblica italiana e l&rsquo;Unione Buddhista Italiana, in attuazione dell&rsquo;articolo 8, terzo comma, della Costituzione&quot;&lt;em&gt;(approvato dal Senato)&lt;/em&gt;&nbsp;(3001)",
-      "stato": "In discussione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3001"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2053. - \"Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170, recante misure urgenti per garantire il regolare avvio dell&rsquo;anno scolastico 2026/2027, per l&rsquo;accompagnamento delle misure del Piano nazionale di ripresa e resilienza (PNRR) di competenza del Ministero dell&rsquo;istruzione e del merito, per la promozione dell&rsquo;integrazione degli studenti stranieri nell&rsquo;ambito scolastico, nonché in materia di formazione superiore e ricerca\" &lt;i&gt;(approvato dal Senato) &lt;/i&gt;(3189)",
-      "stato": "Approvato definitivamente. Legge",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3189"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "GIACHETTI: \"Introduzione dell&rsquo;articolo 47-&lt;i&gt;septies&lt;/i&gt; della legge 26 luglio 1975, n. 354, in materia di detenzione domiciliare allargata nei casi di eccezionale distanza temporale tra la commissione del reato e l&rsquo;esecuzione della pena\" (3144)",
-      "stato": "Assegnato",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3144"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "GIACHETTI: \"Introduzione dell&rsquo;articolo 656-&lt;i&gt;bis &lt;/i&gt;del codice di procedura penale e altre disposizioni concernenti una modalità speciale di esecuzione non carceraria della pena detentiva per i condannati ultrasettantacinquenni\" (3143)",
-      "stato": "Assegnato",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3143"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "\"Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante misure urgenti in materia di giustizia, di funzionalità del Ministero dell&rsquo;interno e di impianti di interesse strategico nazionale\" (3121)",
-      "stato": "Approvato definitivamente dal Senato. Legge",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3121"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "S. 2065. - \"Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell&rsquo;ex ILVA e dell&rsquo;indotto e per il rilancio industriale del territorio\"&lt;i&gt;(approvato dal Senato)&lt;/i&gt;&nbsp; (3199)",
-      "stato": "In corso di esame in Commissione",
-      "data": "2026-11-27",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3199"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRUZZONE ed altri: \"Modifiche alla legge 11 febbraio 1992, n. 157, in materia di revisione dei piani faunistico-venatori regionali, di valutazione di incidenza ambientale e di controllo della fauna selvatica\" (136)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_136"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BOF ed altri: &quot;Disposizioni per l&rsquo;integrazione delle norme adottate in attuazione della direttiva 92/43/CEE del Consiglio, del 21 maggio 1992, relativa alla conservazione degli &lt;em&gt;habitat&lt;/em&gt; naturali e seminaturali e della flora e della fauna selvatiche, mediante introduzione di un regime di deroga per la specie &lt;em&gt;canis lupus&lt;/em&gt;&quot; (1081)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1081"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "CONSIGLIO REGIONALE DEL FRIULI VENEZIA GIULIA: \"Norme in materia di prevenzione dei danni causati dalla fauna selvatica. Modifica alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio\" (1002)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_1002"
-    },
-    {
-      "ramo": "Camera",
-      "titolo": "BRAMBILLA: \"Modifiche alla legge 11 febbraio 1992, n. 157, in materia di periodi di attivit&agrave; venatoria, di divieto dell&rsquo;esercizio venatorio con l&rsquo;accompagnamento di minori e di disciplina del rilascio della licenza di porto di fucile per uso di caccia\" (54)",
-      "stato": "Concluso l'esame da parte della Commissione. In stato di relazione",
-      "data": "2026-11-26",
-      "link": "http://dati.camera.it/ocd/attocamera.rdf/ac19_54"
     }
   ]
 }
