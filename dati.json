@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-09 02:48",
+  "aggiornato_il": "2026-12-09 18:46",
   "fonti": [
     {
       "fonte": "Senato",
@@ -18,10 +18,136 @@
   "atti": [
     {
       "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 165 del codice penale e all'articolo 115-bis del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/55347"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/57491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 2044 del codice civile e all'articolo 185 del codice penale in materia di responsabilità civile nei casi di eccesso di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/59262"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/59843"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60156"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di rilascio di immobili",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60131"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche al codice civile in materia di risarcimento del danno",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60259"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 52 del codice penale in materia di legittima difesa",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60322"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
       "stato": "all'esame assemblea",
-      "data": "2026-12-04",
+      "data": "2026-12-09",
       "link": "http://dati.senato.it/ddl/60549"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
+      "stato": "in relazione",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60441"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60553"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60550"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60529"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 7 del decreto legislativo 24 giugno 2003, n. 209, in materia di destinazione di veicoli fuori uso alle istituzioni scolastiche del sistema nazionale di istruzione e agli istituti tecnologici superiori (ITS Academy) per l'utilizzazione a fini didattici",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60530"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di diritto degli utenti a interagire con una persona fisica nell'ambito dei servizi di assistenza alla clientela",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60448"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
+      "stato": "concluso l'esame",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60651"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60604"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
+      "stato": "esame in comm.",
+      "data": "2026-12-09",
+      "link": "http://dati.senato.it/ddl/60650"
     },
     {
       "ramo": "Senato",
@@ -53,13 +179,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
-      "stato": "assegnato (no esame)",
-      "data": "2026-12-03",
-      "link": "http://dati.senato.it/ddl/60650"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Disposizioni per l'istituzione della Zona franca doganale di Gioia Tauro e per lo sviluppo del Polo logistico del freddo e del distretto agroalimentare",
       "stato": "da assegn. a commis.",
       "data": "2026-12-03",
@@ -71,13 +190,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/56180"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche all'articolo 165 del codice penale e all'articolo 115-bis del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di legittima difesa",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/55347"
     },
     {
       "ramo": "Senato",
@@ -102,13 +214,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/57491"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Disposizioni per l'istituzione del salario minimo",
       "stato": "esame in comm.",
       "data": "2026-12-02",
@@ -116,31 +221,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Modifiche all'articolo 2044 del codice civile e all'articolo 185 del codice penale in materia di responsabilità civile nei casi di eccesso di legittima difesa",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/59262"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/59843"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Istituzione del servizio civile volontario degli anziani",
       "stato": "esame in comm.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60006"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60156"
     },
     {
       "ramo": "Senato",
@@ -165,31 +249,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Disposizioni in materia di rilascio di immobili",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60131"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Istituzione del servizio civile per persone anziane attive",
       "stato": "esame in comm.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60231"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche al codice civile in materia di risarcimento del danno",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60259"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche all'articolo 52 del codice penale in materia di legittima difesa",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60322"
     },
     {
       "ramo": "Senato",
@@ -225,34 +288,6 @@
       "stato": "assegnato (no esame)",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60465"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60553"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60550"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60529"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60491"
     },
     {
       "ramo": "Senato",
@@ -295,41 +330,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-02",
       "link": "http://dati.senato.it/ddl/60631"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche alla legge 12 luglio 2011, n. 112, in materia di indipendenza, pluralismo e compiti dell'Autorità garante per l'infanzia e l'adolescenza",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60648"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "stato": "assegnato (no esame)",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60651"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del servizio civile volontario delle persone anziane",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60578"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "stato": "esame in comm.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60604"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione della Tutela democratica nazionale a garanzia delle libertà costituzionali, dell'integrità delle istituzioni e dei processi democratici e della libera formazione del consenso",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-02",
-      "link": "http://dati.senato.it/ddl/60649"
     }
   ]
 }
