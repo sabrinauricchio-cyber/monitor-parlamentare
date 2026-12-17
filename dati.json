@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-17 11:58",
+  "aggiornato_il": "2026-12-17 17:38",
   "fonti": [
     {
       "fonte": "Senato",
@@ -18,10 +18,94 @@
   "atti": [
     {
       "ramo": "Senato",
+      "titolo": "Legge quadro per lo sviluppo delle isole minori marine, lagunari e lacustri",
+      "stato": "in relazione",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/55339"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche alla legge 4 luglio 2005, n. 123, in materia di protezione dei soggetti malati di celiachia, e disposizioni per la prevenzione e l'informazione in merito alla malattia celiaca",
+      "stato": "concluso l'esame",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/56868"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/57491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Museo delle tradizioni vitivinicole della regione Campania, per la valorizzazione del patrimonio culturale vitivinicolo, e del Premio annuale «Taurasia dalle vigne opime»",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/58153"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/59843"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per la valorizzazione delle isole minori marine, lagunari e lacustri",
+      "stato": "in relazione",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/59988"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 12 della Costituzione in materia di riconoscimento dell'inno nazionale",
+      "stato": "approvato",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60143"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60156"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/59762"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
-      "stato": "all'esame assemblea",
+      "stato": "approvato",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/60427"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di sicurezza e per la prevenzione del disagio giovanile, nonché di ordinamento, organizzazione e funzionamento delle Forze di polizia e del Ministero dell'interno",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60357"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60529"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60491"
     },
     {
       "ramo": "Senato",
@@ -46,17 +130,31 @@
     },
     {
       "ramo": "Senato",
+      "titolo": "Disposizioni per il rafforzamento del «Percorso Lilla» per l'accoglienza e la presa in carico delle persone con disturbi della nutrizione e dell'alimentazione nei servizi di emergenza-urgenza e per la continuità assistenziale",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60602"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Proroga del termine per l'esercizio delle deleghe previste dall'articolo 2 della legge 15 luglio 2022, n. 106",
+      "stato": "concluso l'esame",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60660"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per l'attuazione dell'articolo 33, settimo comma, della Costituzione, per il riconoscimento del diritto alla pratica sportiva quale diritto soggettivo perfetto azionabile erga omnes e per l'istituzione della figura professionale dell'educatore sociale sportivo",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60669"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Modifiche all'articolo 64 del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, e altre disposizioni concernenti la formazione delle classi nelle scuole di ogni ordine e grado",
       "stato": "esame in comm.",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/55688"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Legge quadro per lo sviluppo delle isole minori marine, lagunari e lacustri",
-      "stato": "concluso l'esame",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/55339"
     },
     {
       "ramo": "Senato",
@@ -71,13 +169,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/57194"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/57491"
     },
     {
       "ramo": "Senato",
@@ -109,34 +200,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/59843"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la valorizzazione delle isole minori marine, lagunari e lacustri",
-      "stato": "concluso l'esame",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/59988"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60156"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/59762"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Modifiche al decreto legislativo 8 giugno 2001, n. 231, in materia di responsabilità delle persone giuridiche, delle società e delle associazioni, anche prive di personalità giuridica, per fatti illeciti dipendenti da reato",
       "stato": "esame in comm.",
       "data": "2026-12-16",
@@ -158,13 +221,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Disposizioni in materia di sicurezza e per la prevenzione del disagio giovanile, nonché di ordinamento, organizzazione e funzionamento delle Forze di polizia e del Ministero dell'interno",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60357"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Attribuzione alla regione Lombardia di ulteriori forme e condizioni particolari di autonomia, ai sensi dell'articolo 116, terzo comma, della Costituzione",
       "stato": "esame in comm.",
       "data": "2026-12-16",
@@ -179,24 +235,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60529"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Delega al Governo per la protezione del processo elettorale a livello locale, regionale e nazionale nonché per l'elezione dei membri del Parlamento europeo spettanti all'Italia",
       "stato": "esame in comm.",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/60546"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60491"
     },
     {
       "ramo": "Senato",
@@ -249,6 +291,13 @@
     },
     {
       "ramo": "Senato",
+      "titolo": "Valorizzazione del voto di maturità per l'accesso ai corsi universitari",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60667"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Delega al Governo per l'istituzione del Sistema nazionale per la resilienza democratica e per il contrasto alle manipolazioni informative e alle ingerenze straniere",
       "stato": "esame in comm.",
       "data": "2026-12-16",
@@ -281,55 +330,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/60649"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
-      "stato": "appr. def. non pubbl",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60655"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Introduzione dell'educazione alla legalità digitale nell'ambito del piano triennale dell'offerta formativa",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/60405"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche alla legge 4 luglio 2005, n. 123, in materia di protezione dei soggetti malati di celiachia, e disposizioni per la prevenzione e l'informazione in merito alla malattia celiaca",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/56868"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la valorizzazione del patrimonio culturale dell'Occidente ed europeo delle abbazie, degli insediamenti benedettini medioevali, dei cammini e dei territori delle province sui quali insistono",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/57702"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Dichiarazione di monumento nazionale di teatri italiani",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/58138"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Introduzione dell'articolo 5-bis della legge 3 febbraio 2011, n. 4, in materia di obblighi di informazione nei riguardi del consumatore sull'origine delle carni bovine utilizzate nelle attività diristorazione",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/59708"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Introduzione di un sistema di rintracciabilità dell'origine delle carni bovine impiegate negli alimenti destinati alla somministrazione o alla vendita da asporto e obblighi di informazione nei riguardi del consumatore",
-      "stato": "esame in comm.",
-      "data": "2026-12-15",
-      "link": "http://dati.senato.it/ddl/59718"
     }
   ]
 }
