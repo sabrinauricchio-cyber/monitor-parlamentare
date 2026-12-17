@@ -1,12 +1,12 @@
 {
-  "stato": "ERRORE",
-  "messaggio": "Nessuna delle due fonti risponde correttamente.",
-  "aggiornato_il": "2026-12-16 23:09",
+  "stato": "PARZIALE",
+  "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
+  "aggiornato_il": "2026-12-17 11:32",
   "fonti": [
     {
       "fonte": "Senato",
-      "esito": "ERRORE",
-      "dettaglio": "Fonte non raggiungibile: 403 Client Error: Forbidden for url: https://dati.senato.it/sparql?query=SELECT+%3Fd+WHERE+%7B+%3Fd+a+%3Chttp%3A%2F%2Fdati.senato.it%2Fosr%2FDdl%3E+.+%7D+LIMIT+1"
+      "esito": "OK",
+      "dettaglio": "45 atti (scartate 5 righe con date anomale o duplicate)"
     },
     {
       "fonte": "Camera",
@@ -14,6 +14,322 @@
       "dettaglio": "Fonte non raggiungibile: 503 Server Error: Service Unavailable for url: https://dati.camera.it/sparql?query=PREFIX+ocd%3A+%3Chttp%3A%2F%2Fdati.camera.it%2Focd%2F%3E+SELECT+%3Fa+WHERE+%7B+%3Fa+a+ocd%3Aatto+.+%7D+LIMIT+1&format=application%2Fsparql-results%2Bjson"
     }
   ],
-  "numero_atti": 0,
-  "atti": []
+  "numero_atti": 45,
+  "atti": [
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60427"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60616"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per maggiori tutele economiche e normative a favore dei lavoratori e delle lavoratrici in appalto e per più salute e sicurezza nei luoghi di lavoro",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60595"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60668"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 64 del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, e altre disposizioni concernenti la formazione delle classi nelle scuole di ogni ordine e grado",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/55688"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Legge quadro per lo sviluppo delle isole minori marine, lagunari e lacustri",
+      "stato": "concluso l'esame",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/55339"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 64 del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, e altre disposizioni in materia di formazione delle classi nelle scuole di ogni ordine e grado e di riorganizzazione della rete scolastica",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/56882"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica alla legge 27 dicembre 2017, n. 205, in materia di corresponsione della retribuzione su conto corrente intestato al lavoratore",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/57194"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/57491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche al codice di procedura penale in materia di sequestro di dispositivi, sistemi informatici o telematici o memorie digitali",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/58159"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione dell'Agenzia sulla disinformazione e la sicurezza cognitiva",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/58124"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione di uno scudo democratico a difesa delle libertà costituzionali e dell'integrità del processo democratico dalle ingerenze straniere",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59112"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per la determinazione dei livelli essenziali delle prestazioni",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59476"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59843"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per la valorizzazione delle isole minori marine, lagunari e lacustri",
+      "stato": "concluso l'esame",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59988"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60156"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59762"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche al decreto legislativo 8 giugno 2001, n. 231, in materia di responsabilità delle persone giuridiche, delle società e delle associazioni, anche prive di personalità giuridica, per fatti illeciti dipendenti da reato",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60188"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche all'articolo 64 del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, e altre disposizioni concernenti la formazione delle classi nelle scuole di ogni ordine e grado e rideterminazione del numero di alunni dell'istituzione scolastica necessario per l'assegnazione di un dirigente scolastico con incarico a tempo indeterminato",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/59984"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica alla legge 27 dicembre 2017, n. 205, in materia di corresponsione della retribuzione su conto corrente intestato al lavoratore o alla lavoratrice",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60206"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di sicurezza e per la prevenzione del disagio giovanile, nonché di ordinamento, organizzazione e funzionamento delle Forze di polizia e del Ministero dell'interno",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60357"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Attribuzione alla regione Lombardia di ulteriori forme e condizioni particolari di autonomia, ai sensi dell'articolo 116, terzo comma, della Costituzione",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60556"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Revisione della disciplina della responsabilità amministrativa delle persone giuridiche di cui al decreto legislativo 8 giugno 2001, n. 231",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60501"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60529"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per la protezione del processo elettorale a livello locale, regionale e nazionale nonché per l'elezione dei membri del Parlamento europeo spettanti all'Italia",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60546"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 7 del decreto legislativo 24 giugno 2003, n. 209, in materia di destinazione di veicoli fuori uso alle istituzioni scolastiche del sistema nazionale di istruzione e agli istituti tecnologici superiori (ITS Academy) per l'utilizzazione a fini didattici",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60530"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Riordino e riorganizzazione del Consiglio universitario nazionale",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60497"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60582"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+      "stato": "approvato",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60598"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60639"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Introduzione dell'educazione alla legalità digitale nelle istituzioni scolastiche",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60661"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60665"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per l'istituzione del Sistema nazionale per la resilienza democratica e per il contrasto alle manipolazioni informative e alle ingerenze straniere",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60579"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+      "stato": "approvato",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60604"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile",
+      "stato": "appr. def. non pubbl",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60657"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60659"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Tutela democratica nazionale a garanzia delle libertà costituzionali, dell'integrità delle istituzioni e dei processi democratici e della libera formazione del consenso",
+      "stato": "esame in comm.",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60649"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+      "stato": "appr. def. non pubbl",
+      "data": "2026-12-16",
+      "link": "http://dati.senato.it/ddl/60655"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Introduzione dell'educazione alla legalità digitale nell'ambito del piano triennale dell'offerta formativa",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/60405"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche alla legge 4 luglio 2005, n. 123, in materia di protezione dei soggetti malati di celiachia, e disposizioni per la prevenzione e l'informazione in merito alla malattia celiaca",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/56868"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per la valorizzazione del patrimonio culturale dell'Occidente ed europeo delle abbazie, degli insediamenti benedettini medioevali, dei cammini e dei territori delle province sui quali insistono",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/57702"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Dichiarazione di monumento nazionale di teatri italiani",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/58138"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Introduzione dell'articolo 5-bis della legge 3 febbraio 2011, n. 4, in materia di obblighi di informazione nei riguardi del consumatore sull'origine delle carni bovine utilizzate nelle attività diristorazione",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/59708"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Introduzione di un sistema di rintracciabilità dell'origine delle carni bovine impiegate negli alimenti destinati alla somministrazione o alla vendita da asporto e obblighi di informazione nei riguardi del consumatore",
+      "stato": "esame in comm.",
+      "data": "2026-12-15",
+      "link": "http://dati.senato.it/ddl/59718"
+    }
+  ]
 }
