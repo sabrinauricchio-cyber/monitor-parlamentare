@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-18 16:59",
+  "aggiornato_il": "2026-12-18 20:55",
   "fonti": [
     {
       "fonte": "Senato",
@@ -18,17 +18,17 @@
   "atti": [
     {
       "ramo": "Senato",
+      "titolo": "Modifiche alla legge 4 luglio 2005, n. 123, in materia di protezione dei soggetti malati di celiachia, e disposizioni per la prevenzione e l'informazione in merito alla malattia celiaca",
+      "stato": "in relazione",
+      "data": "2026-12-18",
+      "link": "http://dati.senato.it/ddl/56868"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Legge quadro per lo sviluppo delle isole minori marine, lagunari e lacustri",
       "stato": "in relazione",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/55339"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifiche alla legge 4 luglio 2005, n. 123, in materia di protezione dei soggetti malati di celiachia, e disposizioni per la prevenzione e l'informazione in merito alla malattia celiaca",
-      "stato": "concluso l'esame",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/56868"
     },
     {
       "ramo": "Senato",
@@ -109,6 +109,13 @@
     },
     {
       "ramo": "Senato",
+      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
+      "stato": "esame in comm.",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60582"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita",
       "stato": "assegnato (no esame)",
       "data": "2026-12-17",
@@ -120,6 +127,13 @@
       "stato": "assegnato (no esame)",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/60595"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
+      "stato": "in relazione",
+      "data": "2026-12-17",
+      "link": "http://dati.senato.it/ddl/60665"
     },
     {
       "ramo": "Senato",
@@ -256,13 +270,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60582"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
       "stato": "approvato",
       "data": "2026-12-16",
@@ -281,13 +288,6 @@
       "stato": "assegnato (no esame)",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/60661"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "stato": "assegnato (no esame)",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60665"
     },
     {
       "ramo": "Senato",
