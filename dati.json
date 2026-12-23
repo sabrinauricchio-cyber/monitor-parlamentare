@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-23 12:47",
+  "aggiornato_il": "2026-12-23 19:22",
   "fonti": [
     {
       "fonte": "Senato",
@@ -40,9 +40,16 @@
     {
       "ramo": "Senato",
       "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
-      "stato": "all'esame assemblea",
+      "stato": "appr. con modificaz",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/59762"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso",
+      "stato": "appr. def. non pubbl",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60550"
     },
     {
       "ramo": "Senato",
@@ -61,9 +68,16 @@
     {
       "ramo": "Senato",
       "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "stato": "all'esame assemblea",
+      "stato": "appr. def. non pubbl",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60665"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifiche alla legge 17 ottobre 1967, n. 977, recante norme di tutela del lavoro dei fanciulli e degli adolescenti, per l'introduzione di tirocini a finalità inclusiva ed educativa per minori in condizioni di vulnerabilità sociale",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60682"
     },
     {
       "ramo": "Senato",
@@ -71,6 +85,13 @@
       "stato": "approvato",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60660"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60681"
     },
     {
       "ramo": "Senato",
@@ -298,13 +319,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60681"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Disposizioni per la perequazione automatica integrale dei trattamenti pensionistici rispetto all'andamento del costo della vita e per il rafforzamento della tutela fiscale dei redditi pensionistici più bassi",
       "stato": "esame in comm.",
       "data": "2026-12-22",
@@ -316,20 +330,6 @@
       "stato": "appr. def. non pubbl",
       "data": "2026-12-22",
       "link": "http://dati.senato.it/ddl/60650"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Sistema nazionale per l'olio extravergine di oliva di alta qualità e del marchio \"Olio EVO 100 per cento italiano di alta qualità\"",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60679"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Centro di cultura dell'olio extravergine di oliva \"Centro OlivoCULTURA\"",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60675"
     }
   ]
 }
