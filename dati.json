@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-22 19:57",
+  "aggiornato_il": "2026-12-23 12:05",
   "fonti": [
     {
       "fonte": "Senato",
@@ -18,10 +18,115 @@
   "atti": [
     {
       "ramo": "Senato",
+      "titolo": "Istituzione del Fondo sovrano di sviluppo per la crescita e gli investimenti",
+      "stato": "esame in comm.",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60349"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/57491"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/59843"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60156"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/59762"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60529"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60491"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
       "stato": "all'esame assemblea",
-      "data": "2026-12-20",
+      "data": "2026-12-22",
       "link": "http://dati.senato.it/ddl/60582"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "stato": "esame in comm.",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60639"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
+      "stato": "esame in comm.",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60668"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Proroga del termine per l'esercizio delle deleghe previste dall'articolo 2 della legge 15 luglio 2022, n. 106",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60660"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per la perequazione automatica integrale dei trattamenti pensionistici rispetto all'andamento del costo della vita e per il rafforzamento della tutela fiscale dei redditi pensionistici più bassi",
+      "stato": "esame in comm.",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60624"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
+      "stato": "appr. def. non pubbl",
+      "data": "2026-12-22",
+      "link": "http://dati.senato.it/ddl/60650"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 94 della Costituzione in materia di divieto di apposizione della questione di fiducia su progetti di legge vertenti su materia costituzionale o elettorale",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-21",
+      "link": "http://dati.senato.it/ddl/60527"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 12 della Costituzione in materia di riconoscimento dell'inno nazionale",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-21",
+      "link": "http://dati.senato.it/ddl/60673"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-21",
+      "link": "http://dati.senato.it/ddl/60672"
     },
     {
       "ramo": "Senato",
@@ -74,24 +179,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/57491"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Istituzione del Museo delle tradizioni vitivinicole della regione Campania, per la valorizzazione del patrimonio culturale vitivinicolo, e del Premio annuale «Taurasia dalle vigne opime»",
       "stato": "esame in comm.",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/58153"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Reddito di cura e tutela previdenziale del caregiver familiare",
-      "stato": "esame in comm.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/59843"
     },
     {
       "ramo": "Senato",
@@ -109,20 +200,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Disposizioni per il riconoscimento e l'inclusione lavorativa dei caregiver familiari mediante riserve di posti e titoli di preferenza nei concorsi pubblici",
-      "stato": "esame in comm.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60156"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
-      "stato": "assegnato (no esame)",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/59762"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
       "stato": "approvato",
       "data": "2026-12-17",
@@ -134,20 +211,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/60357"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-      "stato": "esame in comm.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60529"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione della Card del caregiver e disposizioni in materia di contribuzione figurativa per i caregiver familiari conviventi",
-      "stato": "esame in comm.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60491"
     },
     {
       "ramo": "Senato",
@@ -165,13 +228,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
-      "stato": "assegnato (no esame)",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60668"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Istituzione della Direzione investigativa per l'immigrazione e la sicurezza, con funzioni di prevenzione e contrasto dell'immigrazione clandestina e dei reati a essa connessi",
       "stato": "da assegn. a commis.",
       "data": "2026-12-17",
@@ -186,31 +242,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Proroga del termine per l'esercizio delle deleghe previste dall'articolo 2 della legge 15 luglio 2022, n. 106",
-      "stato": "concluso l'esame",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60660"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Disposizioni per l'attuazione dell'articolo 33, settimo comma, della Costituzione, per il riconoscimento del diritto alla pratica sportiva quale diritto soggettivo perfetto azionabile erga omnes e per l'istituzione della figura professionale dell'educatore sociale sportivo",
       "stato": "da assegn. a commis.",
       "data": "2026-12-17",
       "link": "http://dati.senato.it/ddl/60669"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 12 della Costituzione in materia di riconoscimento dell'inno nazionale",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60673"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-17",
-      "link": "http://dati.senato.it/ddl/60672"
     },
     {
       "ramo": "Senato",
@@ -295,41 +330,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-16",
       "link": "http://dati.senato.it/ddl/60501"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Delega al Governo per la protezione del processo elettorale a livello locale, regionale e nazionale nonché per l'elezione dei membri del Parlamento europeo spettanti all'Italia",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60546"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 7 del decreto legislativo 24 giugno 2003, n. 209, in materia di destinazione di veicoli fuori uso alle istituzioni scolastiche del sistema nazionale di istruzione e agli istituti tecnologici superiori (ITS Academy) per l'utilizzazione a fini didattici",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60530"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Riordino e riorganizzazione del Consiglio universitario nazionale",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60497"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
-      "stato": "approvato",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60598"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
-      "stato": "esame in comm.",
-      "data": "2026-12-16",
-      "link": "http://dati.senato.it/ddl/60639"
     }
   ]
 }
