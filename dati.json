@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-24 12:15",
+  "aggiornato_il": "2026-12-24 12:53",
   "fonti": [
     {
       "fonte": "Senato",
@@ -89,7 +89,7 @@
     {
       "ramo": "Senato",
       "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
-      "stato": "assegnato (no esame)",
+      "stato": "esame in comm.",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60681"
     },
