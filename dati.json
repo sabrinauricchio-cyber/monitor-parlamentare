@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-27 11:40",
+  "aggiornato_il": "2026-12-28 14:00",
   "fonti": [
     {
       "fonte": "Senato",
@@ -11,7 +11,7 @@
     {
       "fonte": "Camera",
       "esito": "ERRORE",
-      "dettaglio": "Fonte non raggiungibile: 503 Server Error: Service Unavailable for url: https://dati.camera.it/sparql?query=PREFIX+ocd%3A+%3Chttp%3A%2F%2Fdati.camera.it%2Focd%2F%3E+SELECT+%3Fa+WHERE+%7B+%3Fa+a+ocd%3Aatto+.+%7D+LIMIT+1&format=application%2Fsparql-results%2Bjson"
+      "dettaglio": "Fonte non raggiungibile: 404 Client Error: Not Found for url: https://dati.camera.it/sparql?query=PREFIX+ocd%3A+%3Chttp%3A%2F%2Fdati.camera.it%2Focd%2F%3E+SELECT+%3Fa+WHERE+%7B+%3Fa+a+ocd%3Aatto+.+%7D+LIMIT+1&format=application%2Fsparql-results%2Bjson"
     }
   ],
   "numero_atti": 45,
@@ -46,6 +46,13 @@
     },
     {
       "ramo": "Senato",
+      "titolo": "Attribuzione alla regione Piemonte di ulteriori forme e condizioni particolari di autonomia, ai sensi dell'articolo 116, terzo comma, della Costituzione",
+      "stato": "esame in comm.",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60557"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Modifica all'articolo 76 del testo unico di cui al decreto del Presidente della Repubblica 30 maggio 2002, n. 115, in materia di patrocinio a spese dello Stato in favore delle persone offese da reati commessi con violazione delle norme per la prevenzione degli infortuni sul lavoro, da cui consegua totale inabilità o decesso",
       "stato": "appr. def. non pubbl",
       "data": "2026-12-23",
@@ -74,6 +81,13 @@
     },
     {
       "ramo": "Senato",
+      "titolo": "Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60637"
+    },
+    {
+      "ramo": "Senato",
       "titolo": "Modifiche alla legge 17 ottobre 1967, n. 977, recante norme di tutela del lavoro dei fanciulli e degli adolescenti, per l'introduzione di tirocini a finalità inclusiva ed educativa per minori in condizioni di vulnerabilità sociale",
       "stato": "da assegn. a commis.",
       "data": "2026-12-23",
@@ -92,6 +106,41 @@
       "stato": "esame in comm.",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60681"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Proroga del termine per l'esercizio delle deleghe previste dall'articolo 2 della legge 15 luglio 2022, n. 106",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60687"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60688"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per il riconoscimento professionale, l'autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60652"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione del responsabile per l'inclusione, l'accessibilità e la non discriminazione presso le imprese",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60654"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
+      "stato": "esame in comm.",
+      "data": "2026-12-23",
+      "link": "http://dati.senato.it/ddl/60672"
     },
     {
       "ramo": "Senato",
@@ -193,13 +242,6 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Attribuzione alla regione Piemonte di ulteriori forme e condizioni particolari di autonomia, ai sensi dell'articolo 116, terzo comma, della Costituzione",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60557"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Disposizioni in materia di sicurezza e per la prevenzione del disagio giovanile, nonché di ordinamento, organizzazione e funzionamento delle Forze di polizia e del Ministero dell'interno",
       "stato": "esame in comm.",
       "data": "2026-12-22",
@@ -288,48 +330,6 @@
       "stato": "da assegn. a commis.",
       "data": "2026-12-22",
       "link": "http://dati.senato.it/ddl/60677"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Nota di variazioni al Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
-      "stato": "concluso l'esame",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60680"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per il rafforzamento e l'adeguamento della capacità di difesa nazionale",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60659"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione dell'insegnamento \"Cultura, tecnica e valorizzazione dell'olivo e dell'olio extravergine di oliva\"",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60676"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la promozione dell'olivicoltura sociale",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60678"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la perequazione automatica integrale dei trattamenti pensionistici rispetto all'andamento del costo della vita e per il rafforzamento della tutela fiscale dei redditi pensionistici più bassi",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60624"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
-      "stato": "appr. def. non pubbl",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60650"
     }
   ]
 }
