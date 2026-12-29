@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-29 13:25",
+  "aggiornato_il": "2026-12-29 14:05",
   "fonti": [
     {
       "fonte": "Senato",
@@ -16,6 +16,62 @@
   ],
   "numero_atti": 45,
   "atti": [
+    {
+      "ramo": "Senato",
+      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
+      "stato": "all'esame assemblea",
+      "data": "2026-12-29",
+      "link": "http://dati.senato.it/ddl/60681"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione delle aree strategiche per la competitività produttiva e disposizioni per l'accelerazione degli investimenti produttivi",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60559"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni per rendere effettivo il diritto alla salute mediante il rafforzamento del Servizio sanitario nazionale e la valorizzazione del personale",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60593"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "stato": "esame in comm.",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60639"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Modifica dell'articolo 111-bis del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60625"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di tutela previdenziale dei testimoni di giustizia",
+      "stato": "assegnato (no esame)",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60689"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Istituzione dell'ordine e dell'albo professionale degli informatori scientifici del farmaco",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60691"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Disposizioni in materia di destinazione di una quota del gettito dell'imposta di soggiorno al recupero e alla riqualificazione del patrimonio immobiliare comunale, anche per finalità abitative e sociali",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-28",
+      "link": "http://dati.senato.it/ddl/60690"
+    },
     {
       "ramo": "Senato",
       "titolo": "Disposizioni per il riconoscimento e la tutela del caregiver familiare",
@@ -99,13 +155,6 @@
       "stato": "approvato",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60660"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
-      "stato": "esame in comm.",
-      "data": "2026-12-23",
-      "link": "http://dati.senato.it/ddl/60681"
     },
     {
       "ramo": "Senato",
@@ -277,59 +326,10 @@
     },
     {
       "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60639"
-    },
-    {
-      "ramo": "Senato",
       "titolo": "Introduzione dell'educazione alla legalità digitale nelle istituzioni scolastiche",
       "stato": "esame in comm.",
       "data": "2026-12-22",
       "link": "http://dati.senato.it/ddl/60661"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 7 ottobre 1969, n. 742, in materia di sospensione feriale dei termini processuali",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60605"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Disposizioni per la prevenzione e la cura delle patologie oculari cronico-degenerative, in particolare della maculopatia degenerativa miopica e senile",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60622"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
-      "stato": "appr. def. non pubbl",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60631"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 7 ottobre 1969, n. 742, in materia di sospensione feriale dei termini processuali",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60629"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
-      "stato": "appr. def. non pubbl",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60668"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Istituzione del Fondo per la ricerca e l'innovazione nel settore olivicolo e della piattaforma blockchain per la tracciabilità della filiera",
-      "stato": "da assegn. a commis.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60677"
     }
   ]
 }
