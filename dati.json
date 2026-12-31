@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2026-12-30 20:19",
+  "aggiornato_il": "2026-12-31 12:56",
   "fonti": [
     {
       "fonte": "Senato",
@@ -117,7 +117,7 @@
     {
       "ramo": "Senato",
       "titolo": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari",
-      "stato": "appr. def. non pubbl",
+      "stato": "appr. definit. Legge",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60529"
     },
@@ -131,7 +131,7 @@
     {
       "ramo": "Senato",
       "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "stato": "appr. def. non pubbl",
+      "stato": "appr. definit. Legge",
       "data": "2026-12-23",
       "link": "http://dati.senato.it/ddl/60665"
     },
