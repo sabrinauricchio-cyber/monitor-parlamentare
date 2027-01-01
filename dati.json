@@ -1,7 +1,7 @@
 {
   "stato": "PARZIALE",
   "messaggio": "Funziona solo la fonte Senato: controlla il dettaglio dell'altra qui sotto.",
-  "aggiornato_il": "2027-01-01 13:29",
+  "aggiornato_il": "2027-01-01 14:02",
   "fonti": [
     {
       "fonte": "Senato",
@@ -16,6 +16,20 @@
   ],
   "numero_atti": 45,
   "atti": [
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 31 dicembre 2026, n. 244, recante disposizioni urgenti in materia di termini normativi",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-31",
+      "link": "http://dati.senato.it/ddl/60692"
+    },
+    {
+      "ramo": "Senato",
+      "titolo": "Conversione in legge del decreto-legge 31 dicembre 2026, n. 245, recante proroga di termini in materia di cessioni di mezzi, materiali ed equipaggiamenti nonché misure in materia di assistenza sanitaria agli sfollati dell'Ucraina",
+      "stato": "da assegn. a commis.",
+      "data": "2026-12-31",
+      "link": "http://dati.senato.it/ddl/60693"
+    },
     {
       "ramo": "Senato",
       "titolo": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029",
@@ -316,20 +330,6 @@
       "stato": "esame in comm.",
       "data": "2026-12-22",
       "link": "http://dati.senato.it/ddl/60606"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Modifica all'articolo 1 della legge 7 ottobre 1969, n. 742, in materia di sospensione feriale dei termini processuali",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60607"
-    },
-    {
-      "ramo": "Senato",
-      "titolo": "Introduzione dell'educazione alla legalità digitale nelle istituzioni scolastiche",
-      "stato": "esame in comm.",
-      "data": "2026-12-22",
-      "link": "http://dati.senato.it/ddl/60661"
     }
   ]
 }
